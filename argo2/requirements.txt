@@ -1,0 +1,37 @@
+# Updated requirements.txt for Enhanced FloatChat with Multimodal Support
+
+# Core Streamlit and data processing
+streamlit==1.28.2
+pandas
+numpy
+python-dateutil
+requests
+
+# Visualization libraries
+plotly==5.17.0
+folium==0.15.0
+streamlit-folium==0.15.0
+
+# Database and data processing
+sqlalchemy
+
+h5py>=3.10,<4
+netCDF4==1.6.5
+xarray==2023.11.0
+h5netcdf==1.3.0
+
+# LLM integration
+openai==1.3.7
+python-dotenv==1.0.0
+
+# Image processing for multimodal support
+opencv-python>=4.5.0
+
+# Additional utilities
+scipy>=1.9.0
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+requests==2.32.3
+pillow==10.4.0
+python-multipart==0.0.9
